@@ -1,0 +1,109 @@
+{
+  "asl": {
+    "bytes": 0,
+    "last_attempt": {
+      "at": "20261119T130101321645Z",
+      "error": "exportação e compactação: Exportação dos dados: -- Connecting to base_mdsys_sp.mysql.dbaas.com.br...\n-- Starting transaction...\n-- Setting savepoint...\n-- Retrieving table structure for table ADIANTAMENTO...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table AGENDA...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table AGENDA_GERA_FUNC...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table AGENDA_PARAM...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table AGENDA_RESP...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ARQ_REMESSA...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ARQ_REMESSA_DADOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ARQ_SISPAG...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ARQ_SISPAG_DADOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table AVALIACAO...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table BANCOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table BOLETOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table BOLETOS_PLANTOES...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table CARGOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table CONFIG...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table CONFIG_RELATORIOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table CONTAS_BANCARIAS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table CONTRATOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DADOS_EMPRESA...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DADOS_TEMP...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DASHBOARDS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DIAS_SEMANA...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DISPONIBILIDADE...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DISP_FUNCIONARIOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DOCUMENTOS_PDF...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DOCUMENTOS_PDF_CAMPOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DOCUMENTOS_PDF_ITENS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table DOCUMENTOS_PDF_PESSOAS_CAMPOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table EMAILS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ENTREVISTAS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table EQUIPE_PLANTAO...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ESCOLARIDADE...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ESCOLARIDADE_STATUS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ETIQUETAS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table FLUXO_CAIXA...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table FLUXO_CAIXA_MENSAL...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table FORMA_PGTO...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table GRAU_AFINIDADE...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table GRAU_DEPENDENCIA...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table GRUPOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table INFO_PLANTAO_CLIENTE...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table MESES...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table MODULOS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table MODULOS_TIPO...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table NOTAS_DEBITO...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table ONLINE...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table OPERADORAS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table PAGAMENTO_ITENS...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table PERIODICIDADE...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table PERMISSOES...\n-- Sending SELECT query...\n-- Retrieving rows...\n-- Rolling back to savepoint sp...\n-- Retrieving table structure for table PESSOAS...\n-- Sending SELECT query...\n-- Retrieving rows...\nmysqldump: Error 2013: Lost connection to MySQL server during query when dumping table `PESSOAS` at row: 3253\n"
+    },
+    "latest": null,
+    "overdue": false,
+    "retained": 0,
+    "status": "inactive"
+  },
+  "dgh": {
+    "bytes": 256484015,
+    "last_attempt": {
+      "at": "20261219T060108313008Z",
+      "error": null,
+      "outcome": "uploaded"
+    },
+    "latest": {
+      "bytes": 25857173,
+      "key": "backups/dgh/20261219T060108313008Z_20261219T060000000000Z_dd54a1314a904fcb823e329977edb8db.sql.gz",
+      "sha256": "f03628ce16955e993208eeee1ee893f15d1cbfc295e0eeda17daa716cf7ed9a9"
+    },
+    "overdue": false,
+    "retained": 10,
+    "status": "active"
+  },
+  "eletronicautomacoes": {
+    "bytes": 3006656,
+    "last_attempt": {
+      "at": "20261219T050040634795Z",
+      "error": null,
+      "outcome": "unchanged"
+    },
+    "latest": {
+      "bytes": 335205,
+      "key": "backups/eletronicautomacoes/20261218T050056657620Z_20261218T050000000000Z_152b82dcf93c465ab2f4c0f285ecdd34.sql.gz",
+      "sha256": "c86e3bb9a0c85cfd90f2a1b973875178a9c294f5b644a866970d8193c09a85d3"
+    },
+    "overdue": false,
+    "retained": 9,
+    "status": "active"
+  },
+  "louvorja": {
+    "bytes": 29787406,
+    "last_attempt": {
+      "at": "20261219T010039086607Z",
+      "error": null,
+      "outcome": "uploaded"
+    },
+    "latest": {
+      "bytes": 5960497,
+      "key": "backups/louvorja/20261219T010039086607Z_20261219T010000000000Z_4e82d78c49bc497fa8865da771f69fb2.sql.gz",
+      "sha256": "b571af7124354aed00fac26a247fc9205b9b48e84316e1f4c3338fefd493fcf5"
+    },
+    "overdue": false,
+    "retained": 5,
+    "status": "active"
+  },
+  "mdawiki": {
+    "bytes": 28025731,
+    "last_attempt": {
+      "at": "20261219T030038103483Z",
+      "error": null,
+      "outcome": "uploaded"
+    },
+    "latest": {
+      "bytes": 9434652,
+      "key": "backups/mdawiki/20261219T030038103483Z_20261219T030000000000Z_0d10e886fe9a4dc7ab13f6b5ed78d21c.sql.gz",
+      "sha256": "27c13ef4002a2b8651c570f0650528acacacc4690c547acbcc5321584951cc97"
+    },
+    "overdue": false,
+    "retained": 3,
+    "status": "active"
+  },
+  "mrpag": {
+    "bytes": 42322,
+    "last_attempt": {
+      "at": "20261219T020057145099Z",
+      "error": null,
+      "outcome": "unchanged"
+    },
+    "latest": {
+      "bytes": 14089,
+      "key": "backups/mrpag/20261218T020040062262Z_20261218T020000000000Z_d3293f24f67b4e2285a3a3786901f5c0.sql.gz",
+      "sha256": "9316bc7229b1c8b362bf0bde1cd9b7649f163d6bfbb4bf4d6073a466397de038"
+    },
+    "overdue": false,
+    "retained": 3,
+    "status": "active"
+  },
+  "mx-sys-admin": {
+    "bytes": 258891,
+    "last_attempt": {
+      "at": "20261219T040057803959Z",
+      "error": null,
+      "outcome": "uploaded"
+    },
+    "latest": {
+      "bytes": 51775,
+      "key": "backups/mx-sys-admin/20261219T040057803959Z_20261219T040000000000Z_daf475cf77314f278d87c15d4a155699.sql.gz",
+      "sha256": "93386bb585535e0d50f59bffda6cca88c9ebffee8c138306e651db20ecc268aa"
+    },
+    "overdue": false,
+    "retained": 5,
+    "status": "active"
+  }
+}
